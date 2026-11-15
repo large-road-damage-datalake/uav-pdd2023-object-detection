@@ -2,10 +2,23 @@
   "total_images": 2440,
   "total_annotations": 11158,
   "total_classes": 6,
+  "annotated_images": 2425,
+  "annotation_coverage": 0.9938524590163934,
+  "image_resolution_histogram": {
+    "2592x1944": 2440
+  },
+  "resolution_details": [
+    {
+      "resolution": "2592x1944",
+      "count": 2440
+    }
+  ],
   "splits_breakdown": {
     "data": {
       "images": 2440,
       "annotations": 11158,
+      "annotated_images": 2425,
+      "annotation_coverage": 0.9938524590163934,
       "classes": {
         "Transverse crack": 5398,
         "Alligator crack": 603,
@@ -13,6 +26,9 @@
         "Longitudinal crack": 2994,
         "Pothole": 195,
         "Repair": 282
+      },
+      "image_resolution_histogram": {
+        "2592x1944": 2440
       }
     }
   }

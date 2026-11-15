@@ -22,12 +22,12 @@
     "label_taxonomy_version": "road_damage_v1"
   },
   "imaging_setup": {
-    "camera": "UAV-mounted RGB camera",
+    "camera": "DJI Zenmuse H20 gimbal camera (20 MP, 1/1.7-inch CMOS) on a UAV flying at 30 m",
     "camera_viewpoint": [
       "top-down"
     ],
     "resolution": "2592x1944",
-    "lighting_conditions": "Two weather conditions with varied outdoor illumination",
+    "lighting_conditions": "Daytime; clear weather and some images captured about 1 h after rain",
     "capture_height_mm": 30000,
     "geotagged": false,
     "resolution_details": [
@@ -118,9 +118,11 @@
         "annotation_coverage": 0.9939,
         "dataset_size": "1.98 GB",
         "dataset_size_bytes": 2125386093,
-        "dataset_file_count": 4881
+        "dataset_file_count": 4881,
+        "annotated": true
       }
-    }
+    },
+    "n_images_in_annotated_splits": 2440
   },
   "geographic_coverage": {
     "countries": [
@@ -129,22 +131,22 @@
         "image_count": 2440
       }
     ],
-    "temporal_scope": "Published 2023"
+    "temporal_scope": "Published 2023; collected in Tianjin, China"
   },
   "quality_assurance": {
-    "annotation_quality": "Manually annotated VOC bounding boxes in source release",
+    "annotation_quality": "Manually annotated with labelme in PASCAL VOC format. The source article describes train/val/test list files (test:trainval 2:8, trainval split 8:2) that are not part of this package, which holds all images as one set.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published benchmark dataset"
   },
   "authors": [
     {
       "name": "Haohui Yan",
-      "affiliation": "Hebei University of Technology",
+      "affiliation": "School of Artificial Intelligence, Hebei University of Technology",
       "role": "Dataset Creator"
     },
     {
       "name": "Junfei Zhang",
-      "affiliation": "Hebei University of Technology",
+      "affiliation": "School of Civil and Transportation Engineering, Hebei University of Technology",
       "role": "Dataset Creator"
     }
   ],

@@ -10,7 +10,7 @@ UAV-PDD2023 is a task-specific package derived from the UAV-PDD2023 release on Z
 - Classes: 6 (Alligator crack, Longitudinal crack, Oblique crack, Pothole, Repair, Transverse crack)
 - Annotation format: PASCAL VOC XML bounding boxes
 
-The source paper reports UAV-captured pavement images collected in China and annotated for six distress categories.
+The source paper reports UAV-captured pavement images collected in Tianjin, China at 30 m altitude with a DJI Zenmuse H20 camera, annotated with labelme for six distress categories. The original 5184x3888 captures were split into four 2592x1944 images each.
 
 ## Source Dataset
 
