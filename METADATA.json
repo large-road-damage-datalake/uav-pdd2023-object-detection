@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2"
+    "label_taxonomy_version": "road_damage_v2.1"
   },
   "imaging_setup": {
     "camera": "DJI Zenmuse H20 gimbal camera (20 MP, 1/1.7-inch CMOS) on a UAV flying at 30 m",
@@ -176,7 +176,7 @@
     "year": 2023
   },
   "class_taxonomy": {
-    "version": "road_damage_v2",
+    "version": "road_damage_v2.1",
     "classes": [
       {
         "canonical_name": "crack.alligator",
