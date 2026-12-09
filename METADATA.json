@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v1"
+    "label_taxonomy_version": "road_damage_v2"
   },
   "imaging_setup": {
     "camera": "DJI Zenmuse H20 gimbal camera (20 MP, 1/1.7-inch CMOS) on a UAV flying at 30 m",
@@ -198,7 +198,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -220,7 +220,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -236,15 +236,14 @@
         "aliases": [
           "longitudinal",
           "Longitudinal crack",
-          "Lane Longitudinal Crack",
-          "Sealed Longitudinal Crack"
+          "Lane Longitudinal Crack"
         ],
         "source_labels": [
           "Longitudinal crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -260,16 +259,14 @@
         "aliases": [
           "transverse",
           "Transverse crack",
-          "Transvers Crack",
-          "Sealed Transvers Cracks",
-          "Sealed Transverse Crack"
+          "Transvers Crack"
         ],
         "source_labels": [
           "Transverse crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -290,7 +287,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -311,7 +308,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
