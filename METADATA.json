@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "DJI Zenmuse H20 gimbal camera (20 MP, 1/1.7-inch CMOS) on a UAV flying at 30 m",
@@ -48,7 +48,10 @@
           "description": "Alligator/fatigue cracking distress",
           "color": "#294F71",
           "canonical_name": "crack.alligator",
-          "instances": 603
+          "instances": 603,
+          "source_values": [
+            "Alligator crack"
+          ]
         },
         {
           "id": 2,
@@ -56,7 +59,10 @@
           "description": "Longitudinal crack distress",
           "color": "#529EE2",
           "canonical_name": "crack.longitudinal",
-          "instances": 2994
+          "instances": 2994,
+          "source_values": [
+            "Longitudinal crack"
+          ]
         },
         {
           "id": 3,
@@ -64,7 +70,10 @@
           "description": "Oblique crack distress",
           "color": "#7BED54",
           "canonical_name": "crack.diagonal",
-          "instances": 1686
+          "instances": 1686,
+          "source_values": [
+            "Oblique crack"
+          ]
         },
         {
           "id": 4,
@@ -72,7 +81,10 @@
           "description": "Pothole distress",
           "color": "#A43DC5",
           "canonical_name": "pothole",
-          "instances": 195
+          "instances": 195,
+          "source_values": [
+            "Pothole"
+          ]
         },
         {
           "id": 5,
@@ -80,7 +92,10 @@
           "description": "Patched/repair area",
           "color": "#CD8C37",
           "canonical_name": "repair.general",
-          "instances": 282
+          "instances": 282,
+          "source_values": [
+            "Repair"
+          ]
         },
         {
           "id": 6,
@@ -88,9 +103,16 @@
           "description": "Transverse crack distress",
           "color": "#F6DBA8",
           "canonical_name": "crack.transverse",
-          "instances": 5398
+          "instances": 5398,
+          "source_values": [
+            "Transverse crack"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "label_name",
+        "note": "Each object is labelled by a class name in the source annotation files; source_values lists the exact names used."
+      }
     }
   ],
   "statistics": {
@@ -176,7 +198,7 @@
     "year": 2023
   },
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "crack.alligator",
@@ -189,16 +211,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "alligator",
-          "Alligator crack",
-          "Aligator Crack"
+          "Alligator Crack"
         ],
         "source_labels": [
           "Alligator crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
@@ -213,15 +233,15 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "Oblique crack",
-          "diagonal crack"
+          "Diagonal Crack",
+          "Oblique crack"
         ],
         "source_labels": [
           "Oblique crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "normalized",
         "mapping_confidence": "high",
         "description": "Crack running obliquely to the road centreline."
       },
@@ -236,16 +256,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "longitudinal",
-          "Longitudinal crack",
-          "Lane Longitudinal Crack"
+          "Longitudinal Crack"
         ],
         "source_labels": [
           "Longitudinal crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Crack running roughly parallel to the road centreline."
       },
@@ -260,16 +278,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "transverse",
-          "Transverse crack",
-          "Transvers Crack"
+          "Transverse Crack"
         ],
         "source_labels": [
           "Transverse crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Crack running roughly perpendicular to the road centreline."
       },
@@ -284,14 +300,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "pothole"
+          "Pothole"
         ],
         "source_labels": [
           "Pothole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       },
@@ -313,7 +329,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       }
