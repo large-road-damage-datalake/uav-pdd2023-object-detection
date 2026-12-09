@@ -4,7 +4,7 @@
     "id": "uav-pdd2023-object-detection",
     "name": "UAV-PDD2023",
     "short_name": "uav-pdd2023-od",
-    "description": "Object detection packaging of UAV-PDD2023, a UAV-captured pavement distress dataset with VOC box-level annotations.",
+    "description": "UAV-PDD2023 is a UAV-captured pavement distress dataset with VOC box-level annotations, collected in Tianjin, China.",
     "year": 2023
   },
   "project_context": {
